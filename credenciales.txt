@@ -1,0 +1,19 @@
+api radec produccion
+Usuario: 0004100000
+Password: R@d3c2o25_Pr0duct10n
+https://orders.api.services.radec.mx
+
+La contraseña de root en PostgreSQL es: 
+VJ7vIixdaNQHI
+
+Nombre de la base de datos: quali_db
+Usuario de la base de datos: quali_db_user
+Contraseña: iuNvW3XFatsrK
+
+https://qualiautopartes.com/
+Usuario administrador: admin
+Contraseña: HFEmLx3N62qpaS
+
+
+
+
